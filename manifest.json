@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Filtro de Pescados de Stardew Valley",
+  "version": "1.0",
+  "description": "Añade filtros por estación, clima y localización a la wiki en español.",
+  "content_scripts": [
+    {
+      "matches": ["*://es.stardewvalleywiki.com/Pescados*"],
+      "js": ["content.js"]
+    }
+  ]
+}
